@@ -24,7 +24,7 @@
   <img src="https://img.shields.io/badge/Odoo-18.0-purple?logo=odoo" alt="Odoo 18"/>
   <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python" alt="Python 3.10+"/>
   <img src="https://img.shields.io/badge/License-LGPL--3-green" alt="License"/>
-  <img src="https://img.shields.io/badge/Version-1.3.2-orange" alt="Version"/>
+  <img src="https://img.shields.io/badge/Version-1.3.3-orange" alt="Version"/>
   <img src="https://img.shields.io/badge/PostgreSQL-14+-blue?logo=postgresql" alt="PostgreSQL"/>
 </p>
 
@@ -199,12 +199,13 @@ sequenceDiagram
 Odoo_tool-device_borrow/
 ├── tool_borrow/                     # The Odoo module (the only directory to deploy)
 │   ├── __init__.py
-│   ├── __manifest__.py              # v18.0.1.3.2, depends: base, mail, portal
+│   ├── __manifest__.py              # v18.0.1.3.3, depends: base, mail, portal
 │   ├── controllers/
 │   │   └── portal.py                # /my/equipment, /my/tools, /my/loans, POST /my/tools/<id>/request
 │   ├── data/
 │   │   └── tool_stage_data.xml      # Default stages + default category
 │   ├── i18n/
+│   │   ├── tool_borrow.pot          # Translation template
 │   │   └── zh_TW.po                 # Traditional Chinese translations
 │   ├── models/
 │   │   ├── ir_http.py               # Portal pages follow the user's language
@@ -504,6 +505,10 @@ Round 3 and 5 need `requests`; round 4 needs `playwright` (`pip install playwrig
 ---
 
 ## Changelog
+
+### v1.3.3 (2026-12)
+
+- Complete translation template (`tool_borrow.pot`); Traditional Chinese added for the app name, summary, description and the remaining messages. Existing Chinese texts are unchanged
 
 ### v1.3.2 (2026-11)
 

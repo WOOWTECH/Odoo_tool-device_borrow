@@ -24,7 +24,7 @@
   <img src="https://img.shields.io/badge/Odoo-18.0-purple?logo=odoo" alt="Odoo 18"/>
   <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python" alt="Python 3.10+"/>
   <img src="https://img.shields.io/badge/License-LGPL--3-green" alt="License"/>
-  <img src="https://img.shields.io/badge/版本-1.3.2-orange" alt="Version"/>
+  <img src="https://img.shields.io/badge/版本-1.3.3-orange" alt="Version"/>
   <img src="https://img.shields.io/badge/PostgreSQL-14+-blue?logo=postgresql" alt="PostgreSQL"/>
 </p>
 
@@ -199,12 +199,13 @@ sequenceDiagram
 Odoo_tool-device_borrow/
 ├── tool_borrow/                     # Odoo 模組本體（部署時只需要這個目錄）
 │   ├── __init__.py
-│   ├── __manifest__.py              # v18.0.1.3.2，相依：base、mail、portal
+│   ├── __manifest__.py              # v18.0.1.3.3，相依：base、mail、portal
 │   ├── controllers/
 │   │   └── portal.py                # /my/equipment、/my/tools、/my/loans、POST /my/tools/<id>/request
 │   ├── data/
 │   │   └── tool_stage_data.xml      # 預設階段＋預設類別
 │   ├── i18n/
+│   │   ├── tool_borrow.pot          # 翻譯範本
 │   │   └── zh_TW.po                 # 繁體中文翻譯
 │   ├── models/
 │   │   ├── ir_http.py               # 入口頁面依使用者語言顯示
@@ -504,6 +505,10 @@ v1.3.0 變更後以 7 項 Playwright 瀏覽器檢查驗證 UI：
 ---
 
 ## 版本紀錄
+
+### v1.3.3 (2026-12)
+
+- 補上完整翻譯範本（`tool_borrow.pot`），並補齊模組名稱、摘要、說明與其餘訊息的繁體中文；既有中文字樣不變
 
 ### v1.3.2 (2026-11)
 

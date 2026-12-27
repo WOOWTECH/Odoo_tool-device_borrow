@@ -4,16 +4,17 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0-20260119\n"
+"Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-29 03:10+0000\n"
-"PO-Revision-Date: 2026-05-29 03:10+0000\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: tool_borrow
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
@@ -165,7 +166,6 @@ msgstr "新增可供使用者借用的工具。"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 msgid "All"
 msgstr "全部"
 
@@ -177,7 +177,6 @@ msgstr "批准"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__approved
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
@@ -228,7 +227,6 @@ msgstr "借用狀態"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__borrowed
 #: model:ir.model.fields.selection,name:tool_borrow.selection__tool_tool__state__borrowed
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
@@ -264,23 +262,19 @@ msgstr "瀏覽設備工具及借還管理"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
 msgid "Cannot create loan request for unavailable tool."
 msgstr "無法為不可用的工具建立借用請求。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_tool.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_tool.py:0
 msgid ""
-"Cannot set tool to available while it is borrowed. Please confirm return "
-"first."
+"Cannot set tool to available while it is borrowed. Please confirm return first."
 msgstr "工具借出中，無法設為可借用狀態。請先確認歸還。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_tool.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_tool.py:0
 msgid "Cannot set tool to maintenance while it is borrowed."
 msgstr "工具借出中，無法設為維護狀態。"
 
@@ -305,7 +299,6 @@ msgstr "類別決定此工具可使用哪些屬性"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__code
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
 msgid "Code"
@@ -463,6 +456,11 @@ msgstr "可以批准/拒絕借用請求並查看所有借用記錄"
 #: model:tool.category,name:tool_borrow.tool_category_general
 msgid "General Tools"
 msgstr "一般工具"
+
+#. module: tool_borrow
+#: model_terms:tool.category,note:tool_borrow.tool_category_general
+msgid "General purpose tools without specific category"
+msgstr "沒有特定類別的一般用途工具"
 
 #. module: tool_borrow
 #: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_search
@@ -644,17 +642,10 @@ msgstr "我的借用"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__name
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
 msgid "Name"
 msgstr "名稱"
-
-#. module: tool_borrow
-#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_calendar_event_id
-#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_calendar_event_id
-msgid "Next Activity Calendar Event"
-msgstr "下一個活動行事曆事件"
 
 #. module: tool_borrow
 #: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_date_deadline
@@ -724,56 +715,73 @@ msgstr "傳送失敗的訊息數量"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
+msgid "Only Tool Managers can change the following fields: %(fields)s"
+msgstr "只有工具管理員可以變更下列欄位：%(fields)s"
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid ""
+"Only Tool Managers can create loan requests in a state other than draft."
+msgstr "只有工具管理員可以建立非草稿狀態的借用請求。"
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
 msgid "Only Tool Managers can perform this action."
 msgstr "只有工具管理員可以執行此操作。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
+msgid "Only Tool Managers can reset a rejected request to draft."
+msgstr "只有工具管理員可以將已拒絕的請求重設為草稿。"
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only Tool Managers can set the following fields: %(fields)s"
+msgstr "只有工具管理員可以設定下列欄位：%(fields)s"
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
 msgid "Only approved requests can be confirmed for borrowing."
 msgstr "只有已批准的請求可以確認借出。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
 msgid "Only borrowed tools can be returned."
 msgstr "只有已借出的工具可以歸還。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
 msgid "Only draft requests can be submitted."
 msgstr "只有草稿狀態的請求可以提交。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
 msgid "Only pending requests can be approved."
 msgstr "只有待審核的請求可以批准。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
 msgid "Only pending requests can be rejected."
 msgstr "只有待審核的請求可以拒絕。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
 msgid "Only rejected or pending requests can be reset to draft."
 msgstr "只有已拒絕或待審核的請求可以重設為草稿。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 msgid "Pending"
 msgstr "待審核"
 
@@ -826,7 +834,6 @@ msgstr "已拒絕"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__request_date
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
 msgid "Request Date"
@@ -866,8 +873,13 @@ msgstr "歸還日期"
 
 #. module: tool_borrow
 #. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Return date cannot be earlier than the borrow date."
+msgstr "歸還日期不可早於借出日期。"
+
+#. module: tool_borrow
+#. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__returned
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
@@ -885,7 +897,6 @@ msgstr "簡訊傳送錯誤"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 msgid "Search in All"
 msgstr "搜尋全部"
 
@@ -935,7 +946,6 @@ msgstr "階段名稱必須唯一！"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__state
 #: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__state
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
@@ -976,6 +986,13 @@ msgid "Submit Request"
 msgstr "提交請求"
 
 #. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid ""
+"The tool and borrower can only be changed while the request is a draft."
+msgstr "只有草稿狀態的請求可以變更工具與借用人。"
+
+#. module: tool_borrow
 #: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
 msgid "There are no tools available for you."
 msgstr "目前沒有可供您使用的工具。"
@@ -983,21 +1000,18 @@ msgstr "目前沒有可供您使用的工具。"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
 msgid "This tool is no longer available."
 msgstr "此工具已不可用。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/models/tool_loan.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_loan.py:0
 msgid "This tool is not available for borrowing."
 msgstr "此工具目前無法借用。"
 
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model:ir.model,name:tool_borrow.model_tool_tool
 #: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__tool_id
 #: model:ir.model.fields,field_description:tool_borrow.field_tool_property__tool_id
@@ -1007,7 +1021,15 @@ msgid "Tool"
 msgstr "工具"
 
 #. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid ""
+"Tool \"%(tool)s\" is already borrowed and cannot be assigned to a new loan request."
+msgstr "工具「%(tool)s」已借出，無法指派給新的借用請求。"
+
+#. module: tool_borrow
 #: model:ir.module.category,name:tool_borrow.module_category_tool_borrow
+#: model:ir.module.module,shortdesc:base.module_tool_borrow
 #: model:ir.ui.menu,name:tool_borrow.menu_tool_borrow_root
 msgid "Tool Borrow"
 msgstr "工具借用"
@@ -1047,7 +1069,6 @@ msgstr "工具借用記錄"
 #. module: tool_borrow
 #. odoo-python
 #: code:addons/tool_borrow/controllers/portal.py:0
-#: code:addons/tool_borrow/tool_borrow/controllers/portal.py:0
 #: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
 msgid "Tool Name"
 msgstr "工具名稱"
@@ -1142,11 +1163,21 @@ msgstr "網站溝通記錄"
 
 #. module: tool_borrow
 #. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "You can only create loan requests for yourself."
+msgstr "您只能為自己建立借用請求。"
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "You can only manage your own loan requests."
+msgstr "您只能處理自己的借用請求。"
+
+#. module: tool_borrow
+#. odoo-python
 #: code:addons/tool_borrow/models/tool_tool.py:0
-#: code:addons/tool_borrow/tool_borrow/models/tool_tool.py:0
 msgid ""
-"You cannot delete a tool category containing tools. Please reassign or "
-"remove the tools first."
+"You cannot delete a tool category containing tools. Please reassign or remove the tools first."
 msgstr "無法刪除包含工具的工具類別。請先重新指派或移除工具。"
 
 #. module: tool_borrow
@@ -1165,43 +1196,37 @@ msgid "e.g. Hand Tools"
 msgstr "例如：手工具"
 
 #. module: tool_borrow
-#. odoo-python
-#: code:addons/tool_borrow/models/tool_loan.py:0
-msgid "You can only manage your own loan requests."
-msgstr "您只能處理自己的借用請求。"
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "下一個活動行事曆事件"
 
 #. module: tool_borrow
-#. odoo-python
-#: code:addons/tool_borrow/models/tool_loan.py:0
-msgid "Only Tool Managers can reset a rejected request to draft."
-msgstr "只有工具管理員可以將已拒絕的請求重設為草稿。"
+#: model:ir.module.module,summary:base.module_tool_borrow
+msgid "Manage tool and device borrowing with approval workflow"
+msgstr "工具與設備的借用管理，含審核流程"
 
 #. module: tool_borrow
-#. odoo-python
-#: code:addons/tool_borrow/models/tool_loan.py:0
-msgid "Only Tool Managers can create loan requests in a state other than draft."
-msgstr "只有工具管理員可以建立非草稿狀態的借用請求。"
-
-#. module: tool_borrow
-#. odoo-python
-#: code:addons/tool_borrow/models/tool_loan.py:0
-msgid "Only Tool Managers can set the following fields: %(fields)s"
-msgstr "只有工具管理員可以設定下列欄位：%(fields)s"
-
-#. module: tool_borrow
-#. odoo-python
-#: code:addons/tool_borrow/models/tool_loan.py:0
-msgid "Only Tool Managers can change the following fields: %(fields)s"
-msgstr "只有工具管理員可以變更下列欄位：%(fields)s"
-
-#. module: tool_borrow
-#. odoo-python
-#: code:addons/tool_borrow/models/tool_loan.py:0
-msgid "You can only create loan requests for yourself."
-msgstr "您只能為自己建立借用請求。"
-
-#. module: tool_borrow
-#. odoo-python
-#: code:addons/tool_borrow/models/tool_loan.py:0
-msgid "The tool and borrower can only be changed while the request is a draft."
-msgstr "只有草稿狀態的請求可以變更工具與借用人。"
+#: model:ir.module.module,description:base.module_tool_borrow
+msgid ""
+"\n"
+"Tool Borrow Module\n"
+"==================\n"
+"\n"
+"This module provides functionality to manage internal tool/device lending:\n"
+"\n"
+"* Tool management with status tracking (available, borrowed, maintenance)\n"
+"* Loan request workflow with manager approval\n"
+"* Support for both internal users and portal users\n"
+"* Access control with User/Manager/Admin levels\n"
+msgstr ""
+"\n"
+"工具借用模組\n"
+"============\n"
+"\n"
+"本模組提供內部工具與設備的借用管理功能：\n"
+"\n"
+"* 工具管理與狀態追蹤（可借用、已借出、維護中）\n"
+"* 借用請求流程，由管理員審核\n"
+"* 支援內部使用者與入口網站使用者\n"
+"* 依使用者／管理員／系統管理員分級的存取控制\n"
