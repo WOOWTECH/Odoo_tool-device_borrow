@@ -1,6 +1,6 @@
 {
     'name': 'Tool Borrow',
-    'version': '18.0.1.3.2',
+    'version': '18.0.1.3.3',
     'category': 'Inventory',
     'summary': 'Manage tool and device borrowing with approval workflow',
     'description': """

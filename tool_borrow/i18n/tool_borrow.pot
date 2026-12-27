@@ -1,0 +1,1217 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tool_borrow
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<small class=\"text-muted\">Borrower</small><br/>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "<small class=\"text-muted\">Category</small><br/>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "<small class=\"text-muted\">Code</small><br/>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "<small class=\"text-muted\">Current Borrower</small><br/>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "<small class=\"text-muted\">Status</small><br/>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<small class=\"text-muted\">Tool</small><br/>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<strong>Approved By:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<strong>Approved Date:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<strong>Borrow Date:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<strong>Borrower:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "<strong>Category:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "<strong>Currently borrowed by:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<strong>Draft / Submitted</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<strong>Request Date:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<strong>Return Date:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "<strong>Tool:</strong>"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_needaction
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_needaction
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__active
+msgid "Active"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_exception_decoration
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_state
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_type_icon
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.actions.act_window,help:tool_borrow.tool_category_action
+msgid "Add a new tool category"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_form
+msgid "Add any notes about this loan request..."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "Add any notes for your request..."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_form
+msgid "Add comments..."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Add notes about this tool..."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.actions.act_window,help:tool_borrow.tool_tool_action
+msgid "Add tools that can be borrowed by users."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+msgid "All"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_form
+msgid "Approve"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__approved
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+msgid "Approved"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__approved_by
+msgid "Approved By"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__approved_date
+msgid "Approved Date"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_attachment_count
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_attachment_count
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_tool__state__available
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Available"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__borrow_date
+msgid "Borrow Date"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Borrow Status"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__borrowed
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_tool__state__borrowed
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Borrowed"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__user_id
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+msgid "Borrower"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_equipment
+msgid "Browse available tool equipment"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+msgid "Browse available tools"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_home_tool_borrow
+msgid "Browse equipment and manage borrowing"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Cannot create loan request for unavailable tool."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_tool.py:0
+msgid ""
+"Cannot set tool to available while it is borrowed. Please confirm return first."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_tool.py:0
+msgid "Cannot set tool to maintenance while it is borrowed."
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__category_id
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Category"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__name
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_search
+msgid "Category Name"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__category_id
+msgid "Category determines which properties are available for this tool"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__code
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+msgid "Code"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__color
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__color
+msgid "Color"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__note
+msgid "Comments"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "Communication history"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__company_id
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_search
+msgid "Company"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.ui.menu,name:tool_borrow.menu_tool_config
+msgid "Configuration"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_form
+msgid "Confirm Borrow"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_form
+msgid "Confirm Return"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.actions.act_window,help:tool_borrow.tool_loan_action_my
+msgid "Create a loan request to borrow a tool."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.actions.act_window,help:tool_borrow.tool_tool_action
+msgid "Create your first tool"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__create_uid
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__create_uid
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__create_uid
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__create_uid
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__create_date
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__create_date
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__create_date
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__create_date
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__current_borrower_id
+msgid "Current Borrower"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__current_loan_id
+msgid "Current Loan"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__property_ids
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Custom Properties"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__description
+msgid "Description"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__display_name
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__display_name
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__display_name
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__display_name
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__draft
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+msgid "Draft"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_breadcrumbs_tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_home_tool_borrow
+msgid "Equipment Borrowing"
+msgstr ""
+
+#. module: tool_borrow
+#: model:res.groups,name:tool_borrow.group_tool_manager
+msgid "Equipment Manager"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_breadcrumbs_tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_equipment
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+msgid "Equipment Tools"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_follower_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_follower_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_partner_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_partner_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__activity_type_icon
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: tool_borrow
+#: model:res.groups,comment:tool_borrow.group_tool_manager
+msgid ""
+"Full access to manage tools, approve/reject loans, and configure settings"
+msgstr ""
+
+#. module: tool_borrow
+#: model:tool.category,name:tool_borrow.tool_category_general
+msgid "General Tools"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:tool.category,note:tool_borrow.tool_category_general
+msgid "General purpose tools without specific category"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_search
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Group By"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model,name:tool_borrow.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__has_message
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__has_message
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Has Portal Access"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "History"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__id
+msgid "ID"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_exception_icon
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__activity_exception_icon
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_category__message_needaction
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__message_needaction
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_category__message_has_error
+#: model:ir.model.fields,help:tool_borrow.field_tool_category__message_has_sms_error
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__message_has_error
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__message_has_sms_error
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__message_has_error
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: tool_borrow
+#: model:tool.stage,name:tool_borrow.tool_stage_in_service
+msgid "In Service"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_is_follower
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_is_follower
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__write_uid
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__write_uid
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__write_uid
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__write_uid
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__write_date
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__write_date
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__write_date
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__write_date
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__loan_count
+msgid "Loan Count"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "Loan Details"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__loan_ids
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Loan History"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_breadcrumbs_tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "Loan Request"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.actions.act_window,name:tool_borrow.tool_loan_action
+#: model:ir.actions.act_window,name:tool_borrow.tool_loan_action_from_category
+#: model:ir.ui.menu,name:tool_borrow.menu_tool_loans
+msgid "Loan Requests"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.actions.act_window,help:tool_borrow.tool_loan_action
+msgid "Loan requests will appear here when users submit them."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_form
+msgid "Loans"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Maintenance"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.module.category,description:tool_borrow.module_category_tool_borrow
+msgid "Manage tool borrowing permissions"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_has_error
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_has_error
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.actions.act_window,name:tool_borrow.tool_loan_action_my
+#: model:ir.ui.menu,name:tool_borrow.menu_tool_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_breadcrumbs_tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_equipment
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+msgid "My Loans"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__name
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+msgid "Name"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_date_deadline
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_summary
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_type_id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.actions.act_window,help:tool_borrow.tool_loan_action
+msgid "No loan requests yet"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__notes
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__notes
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Notes"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "Notes (optional)"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_needaction_counter
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_needaction_counter
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_has_error_counter
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_has_error_counter
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_category__message_needaction_counter
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__message_needaction_counter
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_category__message_has_error_counter
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__message_has_error_counter
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only Tool Managers can change the following fields: %(fields)s"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid ""
+"Only Tool Managers can create loan requests in a state other than draft."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only Tool Managers can perform this action."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only Tool Managers can reset a rejected request to draft."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only Tool Managers can set the following fields: %(fields)s"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only approved requests can be confirmed for borrowing."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only borrowed tools can be returned."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only draft requests can be submitted."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only pending requests can be approved."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only pending requests can be rejected."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Only rejected or pending requests can be reset to draft."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+msgid "Pending"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__pending
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+msgid "Pending Approval"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__portal_user_ids
+msgid "Portal Users"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__tool_properties
+msgid "Properties"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_form
+msgid "Properties Definition"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__name
+msgid "Property Name"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__value
+msgid "Property Value"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_form
+msgid "Reject"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__rejected
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+msgid "Rejected"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__request_date
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+msgid "Request Date"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "Request to Borrow"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_form
+msgid "Reset to Draft"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__technician_user_id
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_search
+msgid "Responsible"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_user_id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: tool_borrow
+#: model:tool.stage,name:tool_borrow.tool_stage_retired
+msgid "Retired"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__return_date
+msgid "Return Date"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "Return date cannot be earlier than the borrow date."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_loan__state__returned
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+msgid "Returned"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__message_has_sms_error
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__message_has_sms_error
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+msgid "Search in All"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__portal_user_ids
+msgid "Select portal users who can request to borrow this tool"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__sequence
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Service Status"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Set to Available"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Set to Maintenance"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__stage_id
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Stage"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_stage__name
+msgid "Stage Name"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.constraint,message:tool_borrow.constraint_tool_stage_name_uniq
+msgid "Stage name must be unique!"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__state
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__state
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_search
+msgid "Status"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "Status Timeline"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__activity_state
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "Submit Borrow Request"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_form
+msgid "Submit Request"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid ""
+"The tool and borrower can only be changed while the request is a draft."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+msgid "There are no tools available for you."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "This tool is no longer available."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "This tool is not available for borrowing."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model:ir.model,name:tool_borrow.model_tool_tool
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__tool_id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_property__tool_id
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_loan_view_search
+msgid "Tool"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid ""
+"Tool \"%(tool)s\" is already borrowed and cannot be assigned to a new loan request."
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.module.category,name:tool_borrow.module_category_tool_borrow
+#: model:ir.module.module,shortdesc:base.module_tool_borrow
+#: model:ir.ui.menu,name:tool_borrow.menu_tool_borrow_root
+msgid "Tool Borrow"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.actions.act_window,name:tool_borrow.tool_category_action
+#: model:ir.ui.menu,name:tool_borrow.menu_tool_categories
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_list
+msgid "Tool Categories"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model,name:tool_borrow.model_tool_category
+msgid "Tool Category"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__tool_count
+msgid "Tool Count"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model,name:tool_borrow.model_tool_property
+msgid "Tool Custom Property"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+msgid "Tool Details"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model,name:tool_borrow.model_tool_loan
+msgid "Tool Loan Record"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_tool_view_form
+msgid "Tool Name"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__tool_properties_definition
+msgid "Tool Properties"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model,name:tool_borrow.model_tool_stage
+msgid "Tool Stage"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.actions.act_window,name:tool_borrow.tool_stage_action
+#: model:ir.ui.menu,name:tool_borrow.menu_tool_stages
+msgid "Tool Stages"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.constraint,message:tool_borrow.constraint_tool_tool_code_uniq
+msgid "Tool code must be unique!"
+msgstr ""
+
+#. module: tool_borrow
+#: model:tool.stage,description:tool_borrow.tool_stage_retired
+msgid "Tool has been retired and is no longer in use"
+msgstr ""
+
+#. module: tool_borrow
+#: model:tool.stage,description:tool_borrow.tool_stage_in_service
+msgid "Tool is in normal service condition"
+msgstr ""
+
+#. module: tool_borrow
+#: model:tool.stage,description:tool_borrow.tool_stage_maintenance
+msgid "Tool is under maintenance"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.actions.act_window,name:tool_borrow.tool_tool_action
+#: model:ir.actions.act_window,name:tool_borrow.tool_tool_action_from_category
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__tool_ids
+#: model:ir.ui.menu,name:tool_borrow.menu_tool_tools
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_form
+msgid "Tools"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__activity_exception_decoration
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields.selection,name:tool_borrow.selection__tool_tool__state__maintenance
+#: model:tool.stage,name:tool_borrow.tool_stage_maintenance
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tool_detail
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_tools
+msgid "Under Maintenance"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loan_detail
+msgid "Under Review..."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+msgid "View"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_equipment
+msgid "View and manage loan records"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_category__website_message_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__website_message_ids
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,help:tool_borrow.field_tool_category__website_message_ids
+#: model:ir.model.fields,help:tool_borrow.field_tool_loan__website_message_ids
+#: model:ir.model.fields,help:tool_borrow.field_tool_tool__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "You can only create loan requests for yourself."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_loan.py:0
+msgid "You can only manage your own loan requests."
+msgstr ""
+
+#. module: tool_borrow
+#. odoo-python
+#: code:addons/tool_borrow/models/tool_tool.py:0
+msgid ""
+"You cannot delete a tool category containing tools. Please reassign or remove the tools first."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.portal_my_loans
+msgid "You have no loan requests yet."
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.actions.act_window,help:tool_borrow.tool_loan_action_my
+msgid "You haven't borrowed any tools yet"
+msgstr ""
+
+#. module: tool_borrow
+#: model_terms:ir.ui.view,arch_db:tool_borrow.tool_category_view_form
+msgid "e.g. Hand Tools"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_loan__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tool_borrow.field_tool_tool__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.module.module,summary:base.module_tool_borrow
+msgid "Manage tool and device borrowing with approval workflow"
+msgstr ""
+
+#. module: tool_borrow
+#: model:ir.module.module,description:base.module_tool_borrow
+msgid ""
+"\n"
+"Tool Borrow Module\n"
+"==================\n"
+"\n"
+"This module provides functionality to manage internal tool/device lending:\n"
+"\n"
+"* Tool management with status tracking (available, borrowed, maintenance)\n"
+"* Loan request workflow with manager approval\n"
+"* Support for both internal users and portal users\n"
+"* Access control with User/Manager/Admin levels\n"
+msgstr ""
